@@ -1,0 +1,61 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Node (Frontend)
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+
+# =========================
+# Java / Gradle (Backend)
+# =========================
+pigeongate/.gradle/
+pigeongate/build/
+pigeongate/out/
+pigeongate/*.log
+
+# =========================
+# Java compiled files
+# =========================
+*.class
+*.jar
+*.war
+
+# =========================
+# IDE project files
+# =========================
+*.iml
+*.ipr
+*.iws
+
+# =========================
+# Misc
+# =========================
+coverage/
+tmp/
